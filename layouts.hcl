@@ -6,7 +6,7 @@ resource "layout" "side_by_side" {
 
   column {
     tab "terminal" {
-      target = resource.container.workstation
+      target = resource.terminal.workstation
     }
   }
 }
